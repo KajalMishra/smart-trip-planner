@@ -1,0 +1,106 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background:
+    linear-gradient(rgba(2, 6, 23, 0.75), rgba(2, 6, 23, 0.9)),
+    url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  min-height: 100vh;
+}
+
+.page {
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.badge {
+  background: #22c55e;
+  color: #052e16;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: 52px;
+  margin: 25px 0 15px;
+}
+
+.hero p {
+  color: #dbeafe;
+  font-size: 18px;
+  max-width: 700px;
+  margin: auto;
+}
+
+.card {
+  margin: 40px auto 25px;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+input,
+select {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 14px;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #22c55e, #06b6d4);
+  color: #020617;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+
+.result {
+  max-width: 700px;
+  margin: 25px auto;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.result h2 {
+  color: #38bdf8;
+}
+
+.features {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.features div {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 14px 20px;
+  border-radius: 16px;
+}
