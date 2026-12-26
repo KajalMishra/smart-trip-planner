@@ -1,16 +1,31 @@
-# React + Vite
+# Smart Trip Planner
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + Vite front end for planning trips. Enter a destination, budget and interest, and the app shows a trip summary.
 
-Currently, two official plugins are available:
+Live demo: https://smart-trip-planner-blue.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Status
 
-## React Compiler
+The current app is a prototype. The form collects destination, budget and interest, then shows a template sentence. It does not yet generate a day-by-day itinerary or fetch live weather or traffic data.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Agent skill
 
-## Expanding the ESLint configuration
+The itinerary logic is packaged as an agent skill in the `skill/smart-trip-planner` folder of the packaging workspace. It plans day by day, checks the total against the budget, and can use maps and weather tools when the agent has them.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Tech
+
+React 19, Vite, Framer Motion, Lucide icons.
